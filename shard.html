@@ -7,42 +7,44 @@
 <meta name="description" content="An amethyst world, sharper fights and a clean menu for Minecraft Java 26.2. Premium licence, £3.">
 <meta property="og:title" content="Shard Client for Minecraft | Dyzev"><meta property="og:description" content="An amethyst world, sharper fights and a clean menu for Minecraft Java 26.2. Premium licence, £3.">
 <meta property="og:image" content="https://crazy-invader135.github.io/dyzev-shop-official/img/og.webp"><meta name="twitter:card" content="summary_large_image">
-<link rel="icon" href="icon.svg" type="image/svg+xml">
+<link rel="icon" href="icon.svg?v=2" type="image/svg+xml">
 <link rel="preload" href="fonts/unbounded.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="style.css?v=2">
+<script src="early.js?v=2"></script>
 </head>
 <body class="product">
 <header class="wrap top">
-  <a class="mark" href="./" aria-label="Dyzev, home"><svg viewBox="0 0 30 30" aria-hidden="true"><path fill="#d2ff3c" d="M15 0 30 15 15 30 0 15z"/><path fill="#0f0e13" d="M15 8.5 21.5 15 15 21.500 8.500 15z"/></svg>Dyzev</a>
-  <nav><a href="./#products">Products</a><a class="btn small" href="account.html" data-account>Sign in</a></nav>
+  <a class="mark" href="./" aria-label="Dyzev, home"><svg aria-hidden="true" viewBox="0 0 48 48"><defs><clipPath id="d"><path clip-rule="evenodd" d="M14 4.500C17 3.600 21 3.500 24 3.700 36.500 4.500 45 12.600 45 24S36.500 43.500 24 44.300C21 44.500 17 44.400 14 43.500 7.500 41.600 4.600 38.500 4 32 3.500 26.700 3.500 21.300 4 16 4.600 9.500 7.500 6.400 14 4.500ZM21.500 18C19.200 18 18 19.100 17.900 21.300 17.800 23.100 17.800 24.900 17.900 26.700 18 28.900 19.200 30 21.500 30 26.400 30 29.600 28 29.600 24S26.400 18 21.500 18Z"/></clipPath></defs><g clip-path="url(#d)"><path fill="#93bd12" d="M0 0h48v48H0z"/><path fill="#d2ff3c" d="M11.500 1.500C14.500.600 18.500.500 21.500.700 34 1.500 42 9.600 42 20.500S34 39.700 21.500 40.500C18.500 40.700 14.500 40.600 11.500 39.700 5 37.800 2.100 35 1.500 28.500L0 10Z"/></g><path fill="none" stroke="#fbffe6" stroke-width="3.400" stroke-linecap="round" d="M9.300 18.500C9.500 13.200 11.200 10.600 16 9.600M21.300 9.050h.01"/></svg>Dyzev</a>
+  <nav><a href="products.html" aria-current="page">Products</a><a class="btn small" href="account.html" data-account>Sign in</a></nav>
 </header>
 <main>
-<section class="stage"><img src="img/night.webp" alt="" width="1600" height="900">
+<section class="stage" data-drift><img src="img/night.webp" alt="" width="1600" height="900">
   <div class="wrap">
-    <div><h1>Shard Client</h1><p>Open it, start Minecraft, and the world turns to amethyst. 33 modules in one menu, with no mod loader to set up.</p></div>
-    <aside class="buy"><strong>Premium licence</strong><div class="price">£3</div>
+    <div><h1 class="words"><span>Shard</span> <span>Client</span></h1><p class="late">Open it, start Minecraft, and the world turns to amethyst. 33 modules in one menu, with no mod loader to set up.</p></div>
+    <aside class="buy later"><strong>Premium licence</strong><div class="price">£3</div>
       <button class="btn go wide" data-buy>Buy Premium</button><button class="btn wide" data-download hidden>Download</button><a class="btn wide" href="account.html#redeem">I have a key</a>
       <small>For singleplayer, and anarchy servers that allow clients like this. Most servers don't, and will ban you for it.</small></aside>
   </div>
 </section>
-<section class="wrap section"><h2>What it looks like</h2><p class="lead">Straight from the game, nothing edited.</p>
-  <div class="tour"><div role="tablist" aria-label="Screenshots"><button role="tab" id="t-dusk" aria-controls="view" aria-selected="true" tabindex="0" data-img="dusk"><b>An amethyst world</b>Violet skies, rising crystals, fireflies after dark. All drawn by Shard.</button><button role="tab" id="t-fight" aria-controls="view" aria-selected="false" tabindex="-1" data-img="fight"><b>Fights you can read</b>Damage numbers, a target card, and a crosshair ring that shows your cooldown.</button><button role="tab" id="t-esp" aria-controls="view" aria-selected="false" tabindex="-1" data-img="esp"><b>Nothing hides</b>Players, mobs, ores and chests, outlined through walls.</button><button role="tab" id="t-menu" aria-controls="view" aria-selected="false" tabindex="-1" data-img="menu"><b>One clean menu</b>Press Right Shift. Every module has its own settings and its own key.</button></div><div class="view" id="view" role="tabpanel" aria-labelledby="t-dusk"><img src="img/dusk.webp" alt="Amethyst spires at dusk with crystals floating up" class="on" data-view="dusk"><img src="img/fight.webp" alt="Hitting a husk, with sparks, a damage number and a health card" class="" data-view="fight" loading=lazy><img src="img/esp.webp" alt="Mobs outlined in colour behind a brick wall" class="" data-view="esp" loading=lazy><img src="img/menu.webp" alt="The Shard menu with modules and switches" class="" data-view="menu" loading=lazy></div></div>
+<section class="wrap section"><h2 data-rise>What it looks like</h2><p class="lead" data-rise>Straight from the game.</p>
+  <div class="tour" data-rise><div role="tablist" aria-label="Screenshots"><button role="tab" id="t-dusk" aria-controls="view" aria-selected="true" tabindex="0" data-img="dusk"><b>An amethyst world</b>Violet skies, rising crystals, fireflies after dark. All drawn by Shard.</button><button role="tab" id="t-fight" aria-controls="view" aria-selected="false" tabindex="-1" data-img="fight"><b>Fights you can read</b>Damage numbers, a target card, and a crosshair ring that shows your cooldown.</button><button role="tab" id="t-esp" aria-controls="view" aria-selected="false" tabindex="-1" data-img="esp"><b>Nothing hides</b>Players, mobs, ores and chests, outlined through walls.</button><button role="tab" id="t-menu" aria-controls="view" aria-selected="false" tabindex="-1" data-img="menu"><b>One clean menu</b>Press Right Shift. Every module has its own settings and its own key.</button></div><div class="view" id="view" role="tabpanel" aria-labelledby="t-dusk"><img src="img/dusk.webp" alt="Amethyst spires at dusk with crystals floating up" class="on" data-view="dusk"><img src="img/fight.webp" alt="Hitting a husk, with sparks, a damage number and a health card" class="" data-view="fight" loading=lazy><img src="img/esp.webp" alt="Mobs outlined in colour behind a brick wall" class="" data-view="esp" loading=lazy><img src="img/menu.webp" alt="The Shard menu with modules and switches" class="" data-view="menu" loading=lazy></div></div>
 </section>
-<section class="wrap section"><h2>All 33 modules</h2><div class="mods"><div><h3>Visual</h3><ul><li>ESP</li><li>Tracers</li><li>Ore ESP</li><li>Storage ESP</li><li>Redstone ESP</li><li>Light ESP</li><li>Nametags</li><li>Fullbright</li><li>Freecam</li><li>Name Spoofer</li><li>HUD</li></ul></div><div><h3>Legit visuals</h3><ul><li>Shard Atmosphere</li><li>Cinematic</li><li>Time Changer</li><li>Weather Changer</li><li>Hit Effects</li><li>Custom Crosshair</li><li>Block Outline</li><li>Zoom</li><li>Trails</li><li>Swing Animations</li></ul></div><div><h3>Combat</h3><ul><li>Trigger Bot</li><li>Aimbot</li><li>Silent Aim</li><li>Auto Mace</li><li>Lunge Swap</li><li>S Tap</li><li>Safe Anchor</li><li>Crystal Macro</li><li>Target HUD</li></ul></div><div><h3>Finding and mining</h3><ul><li>Base Finder</li><li>Auto Base Finder</li><li>Auto Ore Miner</li></ul></div></div></section>
-<section class="wrap"><div class="rules" id="rules"><h2>Know where you can use it</h2><div>
+<section class="wrap section"><h2 data-rise>All 33 modules</h2><div class="mods"><div data-rise><h3>Visual</h3><ul><li>ESP</li><li>Tracers</li><li>Ore ESP</li><li>Storage ESP</li><li>Redstone ESP</li><li>Light ESP</li><li>Nametags</li><li>Fullbright</li><li>Freecam</li><li>Name Spoofer</li><li>HUD</li></ul></div><div data-rise><h3>Legit visuals</h3><ul><li>Shard Atmosphere</li><li>Cinematic</li><li>Time Changer</li><li>Weather Changer</li><li>Hit Effects</li><li>Custom Crosshair</li><li>Block Outline</li><li>Zoom</li><li>Trails</li><li>Swing Animations</li></ul></div><div data-rise><h3>Combat</h3><ul><li>Trigger Bot</li><li>Aimbot</li><li>Silent Aim</li><li>Auto Mace</li><li>Lunge Swap</li><li>S Tap</li><li>Safe Anchor</li><li>Crystal Macro</li><li>Target HUD</li></ul></div><div data-rise><h3>Finding and mining</h3><ul><li>Base Finder</li><li>Auto Base Finder</li><li>Auto Ore Miner</li></ul></div></div></section>
+<section class="wrap"><div class="rules" id="rules" data-rise><h2>Know where you can use it</h2><div>
   <p><strong>Use Shard in singleplayer, or on anarchy servers that allow it.</strong> Plenty of its modules count as cheating everywhere else.</p>
   <p>Most servers ban for that. Check a server's rules before you join with Shard on. If you get banned, that's on you, and I can't undo it.</p></div></div></section>
-<section class="wrap section"><h2>What you need</h2><dl class="need">
-  <div><dt>Minecraft</dt><dd>Java Edition 26.2, without Fabric, Forge or other mods. The official launcher and the Modrinth App both work.</dd></div>
-  <div><dt>Computer</dt><dd>Windows 10 or 11</dd></div>
-  <div><dt>Java</dt><dd>A Java 25 JDK, which is free. The smaller "JRE" download won't do.</dd></div>
-  <div><dt>Account</dt><dd>You sign in to download Shard and the first time you open it, then again every 7 days.</dd></div></dl></section>
+<section class="wrap section"><h2 data-rise>What you need</h2><dl class="need">
+  <div data-rise><dt>Minecraft</dt><dd>Java Edition 26.2, without Fabric, Forge or other mods. The official launcher and the Modrinth App both work.</dd></div>
+  <div data-rise><dt>Computer</dt><dd>Windows 10 or 11</dd></div>
+  <div data-rise><dt>Java</dt><dd>A Java 25 JDK, which is free. The smaller "JRE" download won't do.</dd></div>
+  <div data-rise><dt>Account</dt><dd>You sign in to download Shard and the first time you open it, then again every 7 days.</dd></div></dl></section>
 <dialog id="buy" aria-labelledby="buy-t"><div><h2 id="buy-t">Checkout isn't open yet</h2><p>You can't pay on the site for now. If I gave you a licence key, you can use it on your account today.</p>
   <p>Remember: Shard is for singleplayer and anarchy servers that allow it. A ban anywhere else is at your own risk.</p>
   <div class="acts"><a class="btn go" href="account.html#redeem">Use a licence key</a><button class="btn" data-close>Close</button></div></div></dialog>
 </main>
-<footer><div class="wrap"><span>Dyzev</span><span>Not made by, or connected to, Mojang or Microsoft.</span></div></footer>
+<footer><div class="wrap"><span>Dyzev</span><span class="motion" role="group" aria-label="Animations" hidden>Animations <button data-motion="full">Full</button><button data-motion="calm">Calm</button><button data-motion="off">Off</button></span><span>Not made by, or connected to, Mojang or Microsoft.</span></div></footer>
 <script type="module" src="site.js"></script>
+<script type="module" src="motion.js?v=2"></script>
 <script type="module" src="product.js"></script>
 </body>
 </html>

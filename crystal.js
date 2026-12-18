@@ -5,7 +5,7 @@ const gl = canvas?.getContext('webgl', { antialias: true, alpha: true, premultip
 if (gl) start(); else canvas?.remove();
 
 function start() {
-  const still = matchMedia('(prefers-reduced-motion: reduce)').matches;
+  const level = document.documentElement.dataset.level, still = level === 'off', idle = { full: .28, calm: .13, off: 0 }[level];
   const data = [];
   let seed = 11;
   const rnd = () => ((seed = (seed * 16807) % 2147483647) / 2147483647);
@@ -54,13 +54,13 @@ function start() {
   const u = (n) => gl.getUniformLocation(prog, n), uTurn = u('turn'), uWide = u('wide'), uBurst = u('burst'), uTime = u('time'), uScale = u('scale');
   gl.enable(gl.DEPTH_TEST);
 
-  let yaw = .5, tilt = .16, spin = still ? 0 : .28, burst = 0, push = 0, held = null, moved = 0, last = 0, seen = true, queued = false;
+  let yaw = .5, tilt = .16, spin = idle, burst = 0, push = 0, held = null, moved = 0, last = 0, seen = true, queued = false;
   function frame(t) {
     queued = false;
     const dt = Math.min(.05, (t - last) / 1000); last = t;
     const dpr = Math.min(2, devicePixelRatio), w = Math.round(canvas.clientWidth * dpr), h = Math.round(canvas.clientHeight * dpr);
     if (canvas.width !== w || canvas.height !== h) { canvas.width = w; canvas.height = h; gl.viewport(0, 0, w, h); }
-    if (!held) { yaw += spin * dt; spin += ((still ? 0 : .28) - spin) * Math.min(1, dt * 1.6); tilt += (.16 - tilt) * Math.min(1, dt * 1.2); }
+    if (!held) { yaw += spin * dt; spin += (idle - spin) * Math.min(1, dt * 1.6); tilt += (.16 - tilt) * Math.min(1, dt * 1.2); }
     push -= (burst * 9 + push * 3.2) * dt; burst = Math.max(0, burst + push * dt); if (burst === 0 && push < 0) push = 0;
     const a = Math.cos(yaw), b = Math.sin(yaw), c = Math.cos(tilt), d = Math.sin(tilt);
     gl.clearColor(0, 0, 0, 0); gl.clear(gl.COLOR_BUFFER_BIT | gl.DEPTH_BUFFER_BIT);
