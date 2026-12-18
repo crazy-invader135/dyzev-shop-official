@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Your account | Dyzev</title>
+<meta name="description" content="Sign in to the Dyzev shop to use licence keys and download what you own.">
+<meta property="og:title" content="Your account | Dyzev"><meta property="og:description" content="Sign in to the Dyzev shop to use licence keys and download what you own.">
+<meta property="og:image" content="https://crazy-invader135.github.io/dyzev-shop-official/img/og.webp"><meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="icon.svg" type="image/svg+xml">
+<link rel="preload" href="fonts/unbounded.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="style.css">
+</head>
+<body class="">
+<header class="wrap top">
+  <a class="mark" href="./" aria-label="Dyzev, home"><svg viewBox="0 0 30 30" aria-hidden="true"><path fill="#d2ff3c" d="M15 0 30 15 15 30 0 15z"/><path fill="#0f0e13" d="M15 8.5 21.5 15 15 21.500 8.500 15z"/></svg>Dyzev</a>
+  <nav><a href="./#products">Products</a><a class="btn small" href="account.html" data-account>Sign in</a></nav>
+</header>
+<main>
+<div class="desk">
+<section class="sign" id="signed-out" hidden>
+  <div><h1>One account, everything you own</h1><p class="lead">Your licences live here. Sign in to download them on any PC.</p></div>
+  <form class="card" id="sign" novalidate>
+    <div class="seg"><button type="button" data-mode="login" aria-pressed="true">Sign in</button><button type="button" data-mode="register" aria-pressed="false">New account</button></div>
+    <div class="field"><label for="u">Username</label><input id="u" name="username" autocomplete="username" autocapitalize="none" spellcheck="false" maxlength="20" required></div>
+    <div class="field"><label for="p">Password</label><input id="p" name="password" type="password" autocomplete="current-password" maxlength="200" required></div>
+    <button class="btn go wide" id="send">Sign in</button>
+    <p class="note" id="sign-note" role="status" style="margin-top:14px"></p>
+  </form>
+</section>
+<section id="signed-in" hidden>
+  <div class="between" style="margin-bottom:30px"><div><h1 id="hello">Hi</h1><p class="soft" id="until"></p></div><button class="btn" id="out">Sign out</button></div>
+  <div class="card"><h2>Your licences</h2><div id="owned"></div></div>
+  <div class="two">
+    <form class="card" id="redeem"><h2>Use a licence key</h2><p class="soft">It looks like DYZEV-XXXX-XXXX-XXXX-XXXX.</p>
+      <div class="field" style="margin-top:18px"><label for="k">Licence key</label><input id="k" autocomplete="off" autocapitalize="characters" spellcheck="false" required></div><button class="btn go">Add to my account</button><p class="note" role="status" style="margin-top:12px"></p></form>
+    <form class="card" id="pass"><h2>Change password</h2><p class="soft">Signs you out everywhere else.</p>
+      <input type="text" name="username" autocomplete="username" hidden><div class="field" style="margin-top:18px"><label for="c">Current password</label><input id="c" type="password" autocomplete="current-password" required></div>
+      <div class="field"><label for="n">New password</label><input id="n" type="password" autocomplete="new-password" required></div><button class="btn">Change it</button><p class="note" role="status" style="margin-top:12px"></p></form>
+  </div>
+  <div class="card" id="owner" style="margin-top:20px" hidden><h2>Shop owner</h2><p class="soft" id="stats"></p>
+    <form class="inline" id="make"><div class="field"><label for="pr">Product</label><select id="pr"><option value="shard">Shard Client, Premium</option></select></div><div class="field"><label for="ct">How many keys</label><input id="ct" type="number" min="1" max="25" value="1"></div><button class="btn go" style="min-height:52px">Make keys</button></form>
+    <p class="note" role="status" style="margin-top:12px"></p><pre class="keys" id="fresh" hidden></pre><div class="scroll"><table id="keys" hidden><thead><tr><th>Key ends in</th><th>Made</th><th>Used by</th></tr></thead><tbody></tbody></table></div></div>
+</section></div>
+</main>
+<footer><div class="wrap"><span>Dyzev</span><span>Not made by, or connected to, Mojang or Microsoft.</span></div></footer>
+<script type="module" src="site.js"></script>
+<script type="module" src="account.js"></script>
+</body>
+</html>
